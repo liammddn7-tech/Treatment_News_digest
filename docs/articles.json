@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://www.psychiatrictimes.com/view/ahead-of-topline-data-a-timeline-of-azetukalner-for-major-depressive-disorder",
+    "title": "Ahead of Topline Data: A Timeline of Azetukalner for Major Depressive Disorder",
+    "link": "https://www.psychiatrictimes.com/view/ahead-of-topline-data-a-timeline-of-azetukalner-for-major-depressive-disorder",
+    "source": "Psychiatric Times",
+    "published_at": "2026-11-29T17:00:00+00:00",
+    "summary": "",
+    "topics": [],
+    "first_seen": "2026-11-29T19:05:35.044404+00:00"
+  },
+  {
     "id": "https://www.psychiatrictimes.com/view/financial-stress-peaks-in-the-holidays-are-you-asking-about-it",
     "title": "Financial Stress Peaks in the Holidays. Are You Asking About It?",
     "link": "https://www.psychiatrictimes.com/view/financial-stress-peaks-in-the-holidays-are-you-asking-about-it",
@@ -2294,18 +2304,6 @@
     "first_seen": "2026-10-31T16:00:01.374233+00:00"
   },
   {
-    "id": "https://www.psychiatrictimes.com/view/glp-1-receptor-agonists-may-reinforce-restriction-in-patients-with-eating-disorders",
-    "title": "GLP-1 Receptor Agonists May Reinforce Restriction in Patients With Eating Disorders",
-    "link": "https://www.psychiatrictimes.com/view/glp-1-receptor-agonists-may-reinforce-restriction-in-patients-with-eating-disorders",
-    "source": "Psychiatric Times",
-    "published_at": "2026-10-30T16:00:00+00:00",
-    "summary": "",
-    "topics": [
-      "eating-disorder"
-    ],
-    "first_seen": "2026-10-30T16:58:37.276807+00:00"
-  },
-  {
     "id": "https://www.psychiatrictimes.com/view/sabirnetug-misses-primary-endpoint-in-phase-2-alzheimer-disease-trial",
     "title": "Sabirnetug Misses Primary Endpoint in Phase 2 Alzheimer Disease Trial",
     "link": "https://www.psychiatrictimes.com/view/sabirnetug-misses-primary-endpoint-in-phase-2-alzheimer-disease-trial",
@@ -2314,28 +2312,6 @@
     "summary": "",
     "topics": [],
     "first_seen": "2026-10-31T16:00:01.374284+00:00"
-  },
-  {
-    "id": "https://www.psychiatrictimes.com/view/october-2026-in-review-updates-on-the-psychiatric-treatment-pipeline-fda-news",
-    "title": "October 2026 in Review: Updates on the Psychiatric Treatment Pipeline, FDA News",
-    "link": "https://www.psychiatrictimes.com/view/october-2026-in-review-updates-on-the-psychiatric-treatment-pipeline-fda-news",
-    "source": "Psychiatric Times",
-    "published_at": "2026-10-30T14:00:00+00:00",
-    "summary": "",
-    "topics": [
-      "mental-health"
-    ],
-    "first_seen": "2026-10-30T16:58:37.276837+00:00"
-  },
-  {
-    "id": "https://www.psychiatrictimes.com/view/psychedelic-trials-reveal-gaps-between-controlled-efficacy-and-real-world-readiness",
-    "title": "Psychedelic Trials Reveal Gaps Between Controlled Efficacy and Real-World Readiness",
-    "link": "https://www.psychiatrictimes.com/view/psychedelic-trials-reveal-gaps-between-controlled-efficacy-and-real-world-readiness",
-    "source": "Psychiatric Times",
-    "published_at": "2026-10-30T13:30:00+00:00",
-    "summary": "",
-    "topics": [],
-    "first_seen": "2026-10-30T16:58:37.276855+00:00"
   },
   {
     "id": "https://www.healthcaredive.com/news/judge-strikes-down-cms-medical-frailty-policy-medicaid-work-requirements/873284/",
@@ -2348,38 +2324,6 @@
       "policy-and-regulation"
     ],
     "first_seen": "2026-10-31T16:00:03.894074+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=18713",
-    "title": "Promised Rehab, Left Stranded in California",
-    "link": "https://mindsitenews.org/2026/10/29/promised-rehab-left-stranded-in-california/",
-    "source": "MindSite News",
-    "published_at": "2026-10-29T23:27:41+00:00",
-    "summary": "An investigation reveals how California drug rehab recruiters allegedly lured Oklahomans into treatment, with some patients left without adequate care or a way home.",
-    "topics": [
-      "substance-use-disorder"
-    ],
-    "first_seen": "2026-10-30T16:58:38.634731+00:00"
-  },
-  {
-    "id": "https://www.psychiatrictimes.com/view/hhs-updates-national-alzheimer-disease-plan-to-prioritize-prevention",
-    "title": "HHS Updates National Alzheimer Disease Plan to Prioritize Prevention",
-    "link": "https://www.psychiatrictimes.com/view/hhs-updates-national-alzheimer-disease-plan-to-prioritize-prevention",
-    "source": "Psychiatric Times",
-    "published_at": "2026-10-29T18:47:31+00:00",
-    "summary": "",
-    "topics": [],
-    "first_seen": "2026-10-30T16:58:37.276871+00:00"
-  },
-  {
-    "id": "https://www.psychiatrictimes.com/view/neflamapimod-for-dementia-with-lewy-bodies-misses-end-point-subgroup-signal-emerges",
-    "title": "Neflamapimod for Dementia With Lewy Bodies Misses End Point, Subgroup Signal Emerges",
-    "link": "https://www.psychiatrictimes.com/view/neflamapimod-for-dementia-with-lewy-bodies-misses-end-point-subgroup-signal-emerges",
-    "source": "Psychiatric Times",
-    "published_at": "2026-10-29T18:00:00+00:00",
-    "summary": "",
-    "topics": [],
-    "first_seen": "2026-10-30T16:58:37.276886+00:00"
   },
   {
     "id": "https://mindsitenews.org/?p=18723",
@@ -2446,15 +2390,5 @@
     "summary": "Researchers warn that AI chatbots may contribute to loneliness and social isolation by replacing human relationships, calling for better oversight and research.",
     "topics": [],
     "first_seen": "2026-11-02T20:42:23.290784+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=18703",
-    "title": "The Trauma Surgeon Who Aims to Heal Gun Violence",
-    "link": "https://mindsitenews.org/2026/10/26/the-trauma-surgeon-who-aims-to-heal-gun-violence/",
-    "source": "MindSite News",
-    "published_at": "2026-10-26T19:38:12+00:00",
-    "summary": "Dr. Selwyn Rogers explores the gun violence epidemic as a public health crisis, plus Phoenix's street medicine restrictions and Tennessee's youth prisons.",
-    "topics": [],
-    "first_seen": "2026-10-30T16:58:38.634835+00:00"
   }
 ]
