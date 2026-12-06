@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.psychiatrictimes.com/view/screening-for-insomnia-belongs-in-every-psychiatric-evaluation",
+    "title": "Screening for Insomnia Belongs in Every Psychiatric Evaluation",
+    "link": "https://www.psychiatrictimes.com/view/screening-for-insomnia-belongs-in-every-psychiatric-evaluation",
+    "source": "Psychiatric Times",
+    "published_at": "2026-12-06T04:12:03+00:00",
+    "summary": "",
+    "topics": [
+      "mental-health"
+    ],
+    "first_seen": "2026-12-06T19:08:22.571089+00:00"
+  },
+  {
+    "id": "https://www.psychiatrictimes.com/view/lina-augius-md-mph-on-depression-care-access-esketamine-and-postpartum-depression",
+    "title": "Lina Augius, MD, MPH, on Depression Care Access, Esketamine, and Postpartum Depression",
+    "link": "https://www.psychiatrictimes.com/view/lina-augius-md-mph-on-depression-care-access-esketamine-and-postpartum-depression",
+    "source": "Psychiatric Times",
+    "published_at": "2026-12-06T03:12:51+00:00",
+    "summary": "",
+    "topics": [
+      "mental-health"
+    ],
+    "first_seen": "2026-12-06T19:08:22.571132+00:00"
+  },
+  {
+    "id": "https://www.psychiatrictimes.com/view/insomnia-in-psychiatric-patients-starts-with-the-differential-and-the-medication-list",
+    "title": "Insomnia in Psychiatric Patients Starts With the Differential and the Medication List",
+    "link": "https://www.psychiatrictimes.com/view/insomnia-in-psychiatric-patients-starts-with-the-differential-and-the-medication-list",
+    "source": "Psychiatric Times",
+    "published_at": "2026-12-05T21:49:25+00:00",
+    "summary": "",
+    "topics": [
+      "mental-health"
+    ],
+    "first_seen": "2026-12-06T19:08:22.571160+00:00"
+  },
+  {
+    "id": "https://www.psychiatrictimes.com/view/alejandro-alva-md-on-insomnia-narcolepsy-and-vns-in-psychiatric-practice",
+    "title": "Alejandro Alva, MD, on Insomnia, Narcolepsy, and VNS in Psychiatric Practice",
+    "link": "https://www.psychiatrictimes.com/view/alejandro-alva-md-on-insomnia-narcolepsy-and-vns-in-psychiatric-practice",
+    "source": "Psychiatric Times",
+    "published_at": "2026-12-05T19:59:08+00:00",
+    "summary": "",
+    "topics": [
+      "mental-health"
+    ],
+    "first_seen": "2026-12-06T19:08:22.571185+00:00"
+  },
+  {
     "id": "https://www.psychiatrictimes.com/view/from-betel-nuts-to-xanomeline-trospium-the-origin-story-of-muscarinic-treatment-for-schizophrenia",
     "title": "From Betel Nuts to Xanomeline-Trospium: The Origin Story of Muscarinic Treatment for Schizophrenia",
     "link": "https://www.psychiatrictimes.com/view/from-betel-nuts-to-xanomeline-trospium-the-origin-story-of-muscarinic-treatment-for-schizophrenia",
@@ -2278,52 +2326,6 @@
     "first_seen": "2026-11-09T21:22:37.529112+00:00"
   },
   {
-    "id": "https://www.healthcaredive.com/news/judge-sides-with-aca-brokers-lifts-moratorium-on-new-registrations/873994/",
-    "title": "Judge sides with ACA brokers, lifts moratorium on new registrations",
-    "link": "https://www.healthcaredive.com/news/judge-sides-with-aca-brokers-lifts-moratorium-on-new-registrations/873994/",
-    "source": "Healthcare Dive",
-    "published_at": "2026-11-06T15:22:53+00:00",
-    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/viy2zoZSOhVS0jBncpfg8LuUJGIya6_Qym25QcXFBuE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQ2NDE2MTU1XzEuanBn.webp\" /></div></figure><p>A federal judge agreed with brokers&rsquo; arguments that the moratorium, instituted by the CMS to combat fraud on the exchanges, would cause irreparable harm to agents.&nbsp;The injunction paves the way for new brokers to begin training and facilitating enrollments immedi",
-    "topics": [
-      "policy-and-regulation"
-    ],
-    "first_seen": "2026-11-06T17:52:31.812678+00:00"
-  },
-  {
-    "id": "https://www.psychiatrictimes.com/view/podcast-interventional-psychiatry-and-the-challenge-of-difficult-to-treat-depression",
-    "title": "Podcast: Interventional Psychiatry and the Challenge of Difficult-to-Treat Depression",
-    "link": "https://www.psychiatrictimes.com/view/podcast-interventional-psychiatry-and-the-challenge-of-difficult-to-treat-depression",
-    "source": "Psychiatric Times",
-    "published_at": "2026-11-06T15:00:00+00:00",
-    "summary": "",
-    "topics": [
-      "mental-health"
-    ],
-    "first_seen": "2026-11-06T17:52:29.148420+00:00"
-  },
-  {
-    "id": "https://www.psychiatrictimes.com/view/schizophrenia-a-telltale-of-the-brains-complexity",
-    "title": "Schizophrenia: A Telltale of the Brain\u2019s Complexity",
-    "link": "https://www.psychiatrictimes.com/view/schizophrenia-a-telltale-of-the-brains-complexity",
-    "source": "Psychiatric Times",
-    "published_at": "2026-11-06T15:00:00+00:00",
-    "summary": "",
-    "topics": [],
-    "first_seen": "2026-11-06T17:52:29.148469+00:00"
-  },
-  {
-    "id": "https://www.healthcaredive.com/news/cms-ousts-two-no-surprises-arbiters-island-peer-network-medical/873896/",
-    "title": "CMS ousts 2 No Surprises arbiters as critics question impartiality",
-    "link": "https://www.healthcaredive.com/news/cms-ousts-two-no-surprises-arbiters-island-peer-network-medical/873896/",
-    "source": "Healthcare Dive",
-    "published_at": "2026-11-06T14:53:23+00:00",
-    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/0-v_sG-Q-H71WEpxErnJncCzRZ3vI-aH5Ekhgseh2f0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy05NjkwNjU5ODAuanBn.webp\" /></div></figure><p>Earlier this week, the Trump administration denied recertification requests from&nbsp;Island Peer Review Organization and Network Medical Review Company. Insurers cheered the decision, though both arbiters said they were considering appeals.</p>",
-    "topics": [
-      "policy-and-regulation"
-    ],
-    "first_seen": "2026-11-06T17:52:31.812730+00:00"
-  },
-  {
     "id": "https://www.healthcaredive.com/news/new-cms-rule-ties-medicare-billing-privileges-to-owner-conduct/873975/",
     "title": "New CMS rule ties Medicare billing privileges to owner conduct",
     "link": "https://www.healthcaredive.com/news/new-cms-rule-ties-medicare-billing-privileges-to-owner-conduct/873975/",
@@ -2334,18 +2336,6 @@
       "policy-and-regulation"
     ],
     "first_seen": "2026-11-07T16:47:15.523586+00:00"
-  },
-  {
-    "id": "https://www.healthcaredive.com/news/new-cms-rule-ties-medicare-billing-privileges-to-owners-misconduct/873975/",
-    "title": "New CMS rule ties Medicare billing privileges to owners\u2019 misconduct",
-    "link": "https://www.healthcaredive.com/news/new-cms-rule-ties-medicare-billing-privileges-to-owners-misconduct/873975/",
-    "source": "Healthcare Dive",
-    "published_at": "2026-11-06T14:28:53+00:00",
-    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/JroMTiEO1J3X0W6sE138eLmgWx8i_zGjfigjLKYeNeU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTcwMTc2NjYxLmpwZw==.webp\" /></div></figure><p>Regulators have expanded powers to revoke providers&rsquo; Medicare certification, including for parent companies that violate federal rules.</p>\n\n<p>&nbsp;</p>",
-    "topics": [
-      "policy-and-regulation"
-    ],
-    "first_seen": "2026-11-06T17:52:31.812775+00:00"
   },
   {
     "id": "https://www.healthcaredive.com/news/humana-expects-medicare-advantage-membership-growth-2027-hum-q3/873966/",
@@ -2360,90 +2350,6 @@
     "first_seen": "2026-11-07T16:47:15.523616+00:00"
   },
   {
-    "id": "https://bhbusiness.com/?p=12524",
-    "title": "LifeStance CEO Teases Psychedelics in the Company\u2019s Future",
-    "link": "https://bhbusiness.com/2026/11/05/lifestance-ceo-teases-psychedelics-in-the-companys-future/",
-    "source": "Behavioral Health Business",
-    "published_at": "2026-11-05T22:21:26+00:00",
-    "summary": "<p>The leadership of LifeStance Health Group Inc. (Nasdaq: LFST) said it\u2019s too early to talk about how it will handle the looming approval of the first genuinely psychedelic intervention. However, company leadership expressed confidence that its growing specialty division has the chops to adopt a new treatment. It will also use that division as the [&#8230;]</p>\n<p>The post <a href=\"https://bhbusiness.com/2026/11/05/lifestance-ceo-teases-psychedelics-in-the-companys-future/\">LifeStance CEO Tease",
-    "topics": [
-      "mental-health"
-    ],
-    "first_seen": "2026-11-06T17:52:27.892115+00:00"
-  },
-  {
-    "id": "https://bhbusiness.com/?p=12521",
-    "title": "Acadia\u2019s Bed Ramp Strategy Begins to Pay Off",
-    "link": "https://bhbusiness.com/2026/11/05/acadias-bed-ramp-strategy-begins-to-pay-off/",
-    "source": "Behavioral Health Business",
-    "published_at": "2026-11-05T21:27:56+00:00",
-    "summary": "<p>Acadia Healthcare (Nasdaq: ACHC) had a strong third quarter with $895.3 million in total revenue, up 5.1% compared with the same period in 2025. The behavioral health and addiction treatment monolith has focused heavily on adding beds across the facilities it has opened over the last few years. During Q3 alone, Acadia added 220 licensed [&#8230;]</p>\n<p>The post <a href=\"https://bhbusiness.com/2026/11/05/acadias-bed-ramp-strategy-begins-to-pay-off/\">Acadia&#8217;s Bed Ramp Strategy Begins to ",
-    "topics": [
-      "substance-use-disorder",
-      "mental-health"
-    ],
-    "first_seen": "2026-11-06T17:52:27.892183+00:00"
-  },
-  {
-    "id": "https://bhbusiness.com/?p=12518",
-    "title": "How Changing Reimbursement Realities Are Rewriting Behavioral Health M&A",
-    "link": "https://bhbusiness.com/2026/11/05/how-changing-reimbursement-realities-are-rewriting-behavioral-health-ma/",
-    "source": "Behavioral Health Business",
-    "published_at": "2026-11-05T21:07:11+00:00",
-    "summary": "<p>This is an exclusive BHB+ article. The growth-at-all-costs days are over in behavioral health. Buyers now want operators with density, sustainable reimbursement models and a deep continuum of care, according to industry insiders I spoke with at Behavioral Health Business\u2019 INVEST conference last week. \u200bIt\u2019s maybe not the sexy message I was sold at previous [&#8230;]</p>\n<p>The post <a href=\"https://bhbusiness.com/2026/11/05/how-changing-reimbursement-realities-are-rewriting-behavioral-health-m",
-    "topics": [
-      "mental-health",
-      "policy-and-regulation"
-    ],
-    "first_seen": "2026-11-06T17:52:27.892244+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=18805",
-    "title": "High-Functioning Depression is Quiet But Serious",
-    "link": "https://mindsitenews.org/2026/11/05/high-functioning-depression-is-quiet-but-serious/",
-    "source": "MindSite News",
-    "published_at": "2026-11-05T17:09:35+00:00",
-    "summary": "High-functioning depression can leave people feeling emotionally numb despite keeping up with daily responsibilities.",
-    "topics": [
-      "mental-health"
-    ],
-    "first_seen": "2026-11-06T17:52:30.326650+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=18803",
-    "title": "Why a Pregnancy Exemption May Not Protect Moms-To-Be Who Are on Medicaid",
-    "link": "https://mindsitenews.org/2026/11/05/medicaid-work-requirements-could-put-pregnant-women-at-risk-2/",
-    "source": "MindSite News",
-    "published_at": "2026-11-05T17:02:59+00:00",
-    "summary": "New Medicaid work requirements could put pregnant women at risk of losing health coverage, threatening prenatal care and maternal health despite pregnancy exemptions.",
-    "topics": [
-      "policy-and-regulation"
-    ],
-    "first_seen": "2026-11-06T17:52:30.326703+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=18800",
-    "title": "Medicaid Changes Under Trump Undermine Care for Pregnant Women, New Moms",
-    "link": "https://mindsitenews.org/2026/11/05/medicaid-work-requirements-could-put-pregnant-women-at-risk/",
-    "source": "MindSite News",
-    "published_at": "2026-11-05T16:56:07+00:00",
-    "summary": "New Medicaid work requirements could put pregnant women at risk of losing health coverage.",
-    "topics": [
-      "policy-and-regulation"
-    ],
-    "first_seen": "2026-11-06T17:52:30.326731+00:00"
-  },
-  {
-    "id": "https://www.psychiatrictimes.com/view/talking-with-titans-sheldon-preskorn-md-on-the-evolution-of-psychopharmacology",
-    "title": "Talking With Titans: Sheldon Preskorn, MD, on the Evolution of Psychopharmacology",
-    "link": "https://www.psychiatrictimes.com/view/talking-with-titans-sheldon-preskorn-md-on-the-evolution-of-psychopharmacology",
-    "source": "Psychiatric Times",
-    "published_at": "2026-11-05T16:00:00+00:00",
-    "summary": "",
-    "topics": [],
-    "first_seen": "2026-11-06T17:52:29.148499+00:00"
-  },
-  {
     "id": "https://www.psychiatrictimes.com/view/heterogeneity-in-major-depression-rethinking-multimodal-prediction-of-antidepressant-response",
     "title": "Heterogeneity in Major Depression: Rethinking Multimodal Prediction of Antidepressant Response",
     "link": "https://www.psychiatrictimes.com/view/heterogeneity-in-major-depression-rethinking-multimodal-prediction-of-antidepressant-response",
@@ -2454,92 +2360,6 @@
       "mental-health"
     ],
     "first_seen": "2026-11-07T16:47:13.135577+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=18787",
-    "title": "Midterm Voters Reject GOP\u2019s Health Care Agenda While Doctors, Scientists Win Key Races",
-    "link": "https://mindsitenews.org/2026/11/04/election-results-signal-shift-in-us-healthcare-policy-2/",
-    "source": "MindSite News",
-    "published_at": "2026-11-04T21:18:14+00:00",
-    "summary": "Election results put Medicaid cuts, Affordable Care Act subsidies and access to mental health care at the center of the healthcare debate.",
-    "topics": [
-      "mental-health",
-      "policy-and-regulation"
-    ],
-    "first_seen": "2026-11-06T17:52:30.326766+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=18782",
-    "title": "Voters Reject Trump Administration\u2019s Policies, Including Its Health Agenda",
-    "link": "https://mindsitenews.org/2026/11/04/election-results-signal-shift-in-us-healthcare-policy/",
-    "source": "MindSite News",
-    "published_at": "2026-11-04T21:07:25+00:00",
-    "summary": "Election results put Medicaid cuts, Affordable Care Act subsidies and access to mental health care at the center of the healthcare debate.",
-    "topics": [
-      "mental-health",
-      "policy-and-regulation"
-    ],
-    "first_seen": "2026-11-06T17:52:30.326797+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=18789",
-    "title": "For Workers with Long COVID, Asking for Help Now Feels Like a Risk",
-    "link": "https://mindsitenews.org/2026/11/04/long-covid-workers-face-barriers-to-workplace-accommodations/",
-    "source": "MindSite News",
-    "published_at": "2026-11-04T19:15:34+00:00",
-    "summary": "Workers with long COVID face growing challenges as employer resistance and disability policy changes create uncertainty.",
-    "topics": [
-      "policy-and-regulation"
-    ],
-    "first_seen": "2026-11-06T17:52:30.326824+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=18792",
-    "title": "More Research Should be Done on Psychedelics to Treat the Dying, One Doctor Says",
-    "link": "https://mindsitenews.org/2026/11/04/could-psilocybin-therapy-ease-the-fear-of-dying/",
-    "source": "MindSite News",
-    "published_at": "2026-11-04T18:29:46+00:00",
-    "summary": "Psilocybin may ease fear and anxiety in terminally ill patients, raising questions about psychedelic therapy and end-of-life care.",
-    "topics": [
-      "mental-health"
-    ],
-    "first_seen": "2026-11-06T17:52:30.326850+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=18779",
-    "title": "Trump Threats Harm California Election Workers\u2019 Mental Health",
-    "link": "https://mindsitenews.org/2026/11/03/federal-threats-take-toll-on-california-election-officials/",
-    "source": "MindSite News",
-    "published_at": "2026-11-03T20:57:16+00:00",
-    "summary": "California election officials report anxiety, staffing concerns and workplace disruptions as threats and investigations intensify.",
-    "topics": [
-      "mental-health"
-    ],
-    "first_seen": "2026-11-06T17:52:30.326880+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=18774",
-    "title": "California Built Crisis Response Teams. Insurers Aren\u2019t Paying",
-    "link": "https://mindsitenews.org/2026/11/03/california-insurers-fail-to-pay-for-mental-health-crisis-teams-2/",
-    "source": "MindSite News",
-    "published_at": "2026-11-03T20:49:45+00:00",
-    "summary": "California counties say insurers are failing to cover mobile mental health crisis teams, leaving taxpayers with millions in unpaid bills.",
-    "topics": [
-      "mental-health"
-    ],
-    "first_seen": "2026-11-06T17:52:30.326908+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=18768",
-    "title": "Who\u2019s Paying for California\u2019s Crisis Care?",
-    "link": "https://mindsitenews.org/2026/11/03/california-insurers-fail-to-pay-for-mental-health-crisis-teams/",
-    "source": "MindSite News",
-    "published_at": "2026-11-03T20:37:13+00:00",
-    "summary": "California counties say insurers are failing to cover mobile mental health crisis teams, leaving taxpayers with millions in unpaid bills.",
-    "topics": [
-      "mental-health"
-    ],
-    "first_seen": "2026-11-06T17:52:30.326934+00:00"
   },
   {
     "id": "https://www.psychiatrictimes.com/view/consensus-guidance-published-on-glp-1-use-in-eating-disorders",
