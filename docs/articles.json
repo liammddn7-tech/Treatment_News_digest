@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://www.psychiatrictimes.com/view/year-in-review-the-highlights-of-2026",
+    "title": "Year in Review: The Highlights of 2026",
+    "link": "https://www.psychiatrictimes.com/view/year-in-review-the-highlights-of-2026",
+    "source": "Psychiatric Times",
+    "published_at": "2026-12-28T15:00:00+00:00",
+    "summary": "",
+    "topics": [],
+    "first_seen": "2026-12-28T21:25:48.470517+00:00"
+  },
+  {
+    "id": "https://www.psychiatrictimes.com/view/adhd-in-2026-key-updates-in-treatment-diagnosis-and-policy",
+    "title": "ADHD in 2026: Key Updates in Treatment, Diagnosis, and Policy",
+    "link": "https://www.psychiatrictimes.com/view/adhd-in-2026-key-updates-in-treatment-diagnosis-and-policy",
+    "source": "Psychiatric Times",
+    "published_at": "2026-12-28T14:00:00+00:00",
+    "summary": "",
+    "topics": [
+      "policy-and-regulation"
+    ],
+    "first_seen": "2026-12-28T21:25:48.470563+00:00"
+  },
+  {
     "id": "https://www.psychiatrictimes.com/view/developments-in-depression-2026-mdd-updates",
     "title": "Developments in Depression: 2026 MDD Updates",
     "link": "https://www.psychiatrictimes.com/view/developments-in-depression-2026-mdd-updates",
@@ -2267,93 +2289,5 @@
     "summary": "",
     "topics": [],
     "first_seen": "2026-11-30T23:58:49.463423+00:00"
-  },
-  {
-    "id": "https://www.psychiatrictimes.com/view/financial-stress-peaks-in-the-holidays-are-you-asking-about-it",
-    "title": "Financial Stress Peaks in the Holidays. Are You Asking About It?",
-    "link": "https://www.psychiatrictimes.com/view/financial-stress-peaks-in-the-holidays-are-you-asking-about-it",
-    "source": "Psychiatric Times",
-    "published_at": "2026-11-27T18:00:00+00:00",
-    "summary": "",
-    "topics": [],
-    "first_seen": "2026-11-27T19:52:21.608842+00:00"
-  },
-  {
-    "id": "https://www.psychiatrictimes.com/view/what-the-fdas-reported-voucher-pause-could-mean-for-psilocybin-reviews-in-depression",
-    "title": "What the FDA's Reported Voucher Pause Could Mean for Psilocybin Reviews in Depression",
-    "link": "https://www.psychiatrictimes.com/view/what-the-fdas-reported-voucher-pause-could-mean-for-psilocybin-reviews-in-depression",
-    "source": "Psychiatric Times",
-    "published_at": "2026-11-27T17:00:00+00:00",
-    "summary": "",
-    "topics": [
-      "mental-health"
-    ],
-    "first_seen": "2026-11-27T19:52:21.608888+00:00"
-  },
-  {
-    "id": "https://www.psychiatrictimes.com/view/reading-to-support-child-brain-development-why-child-mental-health-starts-with-a-picture-book",
-    "title": "Reading to Support Child Brain Development: Why Child Mental Health Starts With a Picture Book",
-    "link": "https://www.psychiatrictimes.com/view/reading-to-support-child-brain-development-why-child-mental-health-starts-with-a-picture-book",
-    "source": "Psychiatric Times",
-    "published_at": "2026-11-27T15:00:00+00:00",
-    "summary": "",
-    "topics": [
-      "mental-health"
-    ],
-    "first_seen": "2026-11-27T19:52:21.608924+00:00"
-  },
-  {
-    "id": "https://www.psychiatrictimes.com/view/is-compulsive-buying-a-mental-disorder-what-the-latest-evidence-says",
-    "title": "Is Compulsive Buying a Mental Disorder? What the Latest Evidence Says",
-    "link": "https://www.psychiatrictimes.com/view/is-compulsive-buying-a-mental-disorder-what-the-latest-evidence-says",
-    "source": "Psychiatric Times",
-    "published_at": "2026-11-27T14:00:00+00:00",
-    "summary": "",
-    "topics": [],
-    "first_seen": "2026-11-27T19:52:21.608954+00:00"
-  },
-  {
-    "id": "https://www.psychiatrictimes.com/view/eating-disorders-across-the-spectrum-expert-insights-for-the-holidays",
-    "title": "Eating Disorders Across the Spectrum: Expert Insights for the Holidays",
-    "link": "https://www.psychiatrictimes.com/view/eating-disorders-across-the-spectrum-expert-insights-for-the-holidays",
-    "source": "Psychiatric Times",
-    "published_at": "2026-11-26T20:00:00+00:00",
-    "summary": "",
-    "topics": [
-      "eating-disorder"
-    ],
-    "first_seen": "2026-11-27T19:52:21.608984+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=19022",
-    "title": "California\u2019s Widened Conservatorship Law is Not Helping Enough People",
-    "link": "https://mindsitenews.org/2026/11/25/californias-widened-conservatorship-law-is-not-helping-enough-people/",
-    "source": "MindSite News",
-    "published_at": "2026-11-25T20:05:49+00:00",
-    "summary": "California expanded its conservatorship law, but families say gaps in implementation are leaving vulnerable people without care.",
-    "topics": [],
-    "first_seen": "2026-11-28T18:46:22.316413+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=19018",
-    "title": "Kratom and 7-OH Can Feel Like a Miracle. Quitting Can Feel Like a Nightmare.",
-    "link": "https://mindsitenews.org/2026/11/25/7-oh-the-potent-opioid-fueling-addiction-and-federal-restrictions/",
-    "source": "MindSite News",
-    "published_at": "2026-11-25T19:56:34+00:00",
-    "summary": "7-OH, a potent opioid sold at gas stations and online, offers pain relief for some but carries serious addiction risks.",
-    "topics": [
-      "substance-use-disorder"
-    ],
-    "first_seen": "2026-11-28T18:46:22.316448+00:00"
-  },
-  {
-    "id": "https://mindsitenews.org/?p=19014",
-    "title": "What Not To Say To Your Adult Kids at Thanksgiving",
-    "link": "https://mindsitenews.org/2026/11/25/what-not-to-say-to-your-adult-kids-at-thanksgiving/",
-    "source": "MindSite News",
-    "published_at": "2026-11-25T19:33:04+00:00",
-    "summary": "Spoiler alert: Avoid phrases like \u201cyou\u2019re being sensitive\u201d or \"Seconds? Really?\"",
-    "topics": [],
-    "first_seen": "2026-11-27T19:52:22.770133+00:00"
   }
 ]
